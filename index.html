@@ -78,7 +78,7 @@ footer strong{color:var(--gold);letter-spacing:2px;font-size:17px}
 <p>Discover sunglasses that define your personality. Explore stylish designs and find the perfect pair for your everyday look.</p>
 <a href="#collection" class="primary">EXPLORE SUNGLASSES ↗</a>
 </div>
-<div class="hero-stage"><img class="hero-glasses" src="images/sunglasses-01.svg" alt="Classic Aviator sunglasses"></div>
+<div class="hero-stage"><img class="hero-glasses" src="sunglasses-01.svg" alt="Classic Aviator sunglasses"></div>
 </section>
 
 <section class="section" id="collection">
@@ -90,7 +90,7 @@ footer strong{color:var(--gold);letter-spacing:2px;font-size:17px}
 <div class="viewer">
 <div class="viewer-label">INTERACTIVE PRODUCT VIEW</div>
 <h2 id="viewTitle">Classic Aviator</h2><p>Swipe left or right to explore the collection.</p>
-<div class="viewer-stage" id="viewerStage"><img id="viewerImage" src="images/sunglasses-01.svg" alt="Selected sunglasses"></div>
+<div class="viewer-stage" id="viewerStage"><img id="viewerImage" src="sunglasses-01.svg" alt="Selected sunglasses"></div>
 <div class="viewer-controls"><button class="circle-btn" id="prev" aria-label="Previous sunglasses">‹</button><div class="dots" id="dots"></div><button class="circle-btn" id="next" aria-label="Next sunglasses">›</button></div>
 <div class="hint">TOUCH AND SWIPE TO CHANGE SUNGLASSES</div>
 </div>
@@ -124,12 +124,12 @@ footer strong{color:var(--gold);letter-spacing:2px;font-size:17px}
 <script>
 const SHOP_WHATSAPP = "919517340961";
 const products = [
-{name:"Classic Aviator",desc:"Timeless aviator look",image:"images/sunglasses-01.svg"},
-{name:"Urban Black",desc:"Bold everyday style",image:"images/sunglasses-02.svg"},
-{name:"Retro Round",desc:"Vintage inspired design",image:"images/sunglasses-03.svg"},
-{name:"Sport Edge",desc:"Modern sporty look",image:"images/sunglasses-04.svg"},
-{name:"Golden Classic",desc:"Elegant golden finish",image:"images/sunglasses-05.svg"},
-{name:"Midnight Square",desc:"Minimal black style",image:"images/sunglasses-06.svg"}
+{name:"Classic Aviator",desc:"Timeless aviator look",image:"sunglasses-01.svg"},
+{name:"Urban Black",desc:"Bold everyday style",image:"sunglasses-02.svg"},
+{name:"Retro Round",desc:"Vintage inspired design",image:"sunglasses-03.svg"},
+{name:"Sport Edge",desc:"Modern sporty look",image:"sunglasses-04.svg"},
+{name:"Golden Classic",desc:"Elegant golden finish",image:"sunglasses-05.svg"},
+{name:"Midnight Square",desc:"Minimal black style",image:"sunglasses-06.svg"}
 ];
 let current=0;
 document.getElementById("products").innerHTML=products.map((p,i)=>`
