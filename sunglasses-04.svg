@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" role="img" aria-label="Sport Edge sunglasses">
+<defs><linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".65"/><stop offset=".45" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient></defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M83 76 L28 54 Q18 51 13 60" fill="none" stroke="#202b2c" stroke-width="12"/>
+<path d="M317 76 L372 54 Q382 51 387 60" fill="none" stroke="#202b2c" stroke-width="12"/>
+
+        <path d="M78 76 Q140 48 195 76 L182 144 Q150 174 110 153 Q84 133 78 76Z" fill="#182b34" stroke="#202b2c" stroke-width="12"/>
+        <path d="M205 76 Q260 48 322 76 Q316 133 290 153 Q250 174 218 144Z" fill="#182b34" stroke="#202b2c" stroke-width="12"/>
+<path d="M187 79 Q200 67 213 79" fill="none" stroke="#202b2c" stroke-width="10"/>
+<path d="M102 79 L137 70" stroke="url(#shine)" stroke-width="7" opacity=".8"/>
+<path d="M232 79 L267 70" stroke="url(#shine)" stroke-width="7" opacity=".8"/>
+</g></svg>
